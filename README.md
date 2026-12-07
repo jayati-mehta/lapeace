@@ -6,6 +6,17 @@ Created in [T3 Code](https://t3.codes).
 
 A public website about English speech recognition and Mississauga language communities, built with React, TypeScript and Vite.
 
+## Sheridan Datathon 2026
+
+La Peace is a collaborative project exploring English speech recognition across Mississauga language communities, with a research dashboard and Call Check interface.
+
+**Team:** Jayati Mehta, Bahar Hakimpour, Murtada Lakhdar and Hisham Ahmad.
+
+- [Original team repository](https://github.com/MurtLK/lapeace)
+- [Live website](https://lapeace-tau.vercel.app/)
+
+This portfolio fork preserves the original team's work and attribution. The project is a team achievement, not an individual implementation.
+
 ## Run the website
 
 ```sh
