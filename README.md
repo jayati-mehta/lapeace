@@ -1,8 +1,6 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# LAPEACE
-
-Created in [T3 Code](https://t3.codes).
+# LAPEACE — AI Speech Recognition & Fairness
 
 A public website about English speech recognition and Mississauga language communities, built with React, TypeScript and Vite.
 
@@ -36,7 +34,7 @@ npm test
 npm run build
 ```
 
-See the [PRD](docs/frontend/PRD.md), [frontend specification](docs/frontend/spec.md) and [design direction](DESIGN.md). The build is implemented directly in code; these documents contain no builder starter prompts.
+See the [PRD](docs/frontend/PRD.md), [frontend specification](docs/frontend/spec.md) and [design direction](DESIGN.md). 
 
 ## Vercel
 
