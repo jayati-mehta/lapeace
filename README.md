@@ -1,6 +1,6 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# LAPEACE — AI Speech Recognition & Fairness
+# La Peace - Making AI Speech Recognition Fairer
 
 A public website about English speech recognition and Mississauga language communities, built with React, TypeScript and Vite.
 
