@@ -26,6 +26,10 @@ Open [the homepage](http://127.0.0.1:5173/). Open dashboard opens the LAPEACE re
 
 The integrated dashboard comes from `origin/hisham/wire-site`; the backend comes from `origin/hisham/backend`. See [dashboard setup](docs/dashboard/INTEGRATION.md). Transcript analysis works from bundled CSV files. All 468 recordings have bundled, compressed web previews with source attribution. Census has a bundled snapshot. Provider credentials stay on the backend. Live Call Check requires separate server-side configuration.
 
+## Portfolio fork dashboard guidance
+
+The overview separates group mean bars from individual recording variation and includes the recording count, metric definitions and a data driven summary of the current selection. The original team scoring, datasets, audio provenance, review workflow and project attribution remain unchanged. This is an enhancement in Jayati's portfolio fork, not a change to the original team repository.
+
 ## Verification
 
 ```sh
