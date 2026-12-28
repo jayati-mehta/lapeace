@@ -16,8 +16,8 @@ export function DashboardGuide() {
       <div className="lp-container lp-editorial-split">
         <div className="lp-editorial-split__head">
           <h2 id="dashboard-guide-heading" className="lp-section__title">What is the dashboard for?</h2>
-          <p className="lp-section__lead">Start in Overview, then open a recording in Clip explorer to inspect the words behind the score.</p>
-          <p className="lp-guide-note">Word error rate counts changed, missing and extra words relative to the reference. It can exceed 100%. Listen before marking an error because a speaker may depart from the script.</p>
+          <p className="lp-section__lead">Start in Overview to compare error rates and recording counts. Then open a recording in Clip explorer to understand the individual words behind the score.</p>
+          <p className="lp-guide-note">Word error rate counts changed, missing and extra words relative to the reference. Sentence error rate counts reference sections with at least one error. Lower is better for both measures; word error rate can exceed 100%. Listen before marking an error because a speaker may depart from the script.</p>
         </div>
         <dl className="lp-ledger lp-dashboard-guide">
           {sections.map(section => (
